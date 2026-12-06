@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>吳奕靚 Léana Wu｜語境織者 · 個人數位名片</title>
+  <meta name="description" content="吳奕靚（Léana Wu）— 國立臺灣大學經濟學系｜INNORA AI 命盤「語境織者」。專注於 AI 產品企劃、提示工程與跨文化商業溝通。" />
+
+  <!-- Open Graph / 社群分享預覽標籤 -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://wuejean2.github.io/" />
+  <meta property="og:title" content="吳奕靚 Léana Wu｜語境織者 · 個人數位名片" />
+  <meta property="og:description" content="臺大經濟系 × AI 產品企劃 × 提示工程。把複雜需求轉譯為清晰執行的語境織者。" />
+  <meta property="og:image" content="https://wuejean2.github.io/assets/portrait.jpg" />
+
+  <!-- 字體載入（離線時會自動優雅降級為系統字體） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- 背景細緻光暈裝飾 -->
+  <div class="ambient-glow ambient-glow-top" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-bottom" aria-hidden="true"></div>
+
+  <!-- 頂部導覽列 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">Léana Wu</span>
+        <span class="brand-sep">·</span>
+        <span class="brand-zh" data-i18n="brandRole">語境織者</span>
+      </a>
+
+      <nav class="nav-links" aria-label="主要導覽">
+        <a href="#ai-profile" data-i18n="navAi">AI 命盤</a>
+        <a href="#experience" data-i18n="navExp">經歷實戰</a>
+        <a href="#skills" data-i18n="navSkills">專業能力</a>
+        <a href="#philosophy" data-i18n="navPhil">價值觀</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="lang-toggle" class="btn btn-ghost btn-sm" type="button" aria-label="切換語言">
+          EN
+        </button>
+        <button id="open-share-btn" class="btn btn-gold btn-sm" type="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="18" cy="5" r="3"></circle>
+            <circle cx="6" cy="12" r="3"></circle>
+            <circle cx="18" cy="19" r="3"></circle>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+          </svg>
+          <span data-i18n="btnShare">分享名片</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container main-content">
+    <!-- 1. 主名片 Hero 區塊 -->
+    <section class="hero-card" aria-label="個人名片主資訊">
+      <div class="hero-grid">
+        <div class="hero-portrait-col">
+          <div class="portrait-frame">
+            <img src="./assets/portrait.jpg" alt="吳奕靚 Léana Wu 個人照片" class="portrait-img" />
+            <div class="portrait-badge">
+              <span class="badge-star">✦</span>
+              <span>INNORA · </span>
+              <span data-i18n="archetype">語境織者</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-info-col">
+          <div class="hero-eyebrow" data-i18n="heroSchool">國立臺灣大學 經濟學系 · 臺北</div>
+          <h1 class="hero-title">
+            <span class="hero-name-zh">吳奕靚</span>
+            <span class="hero-name-en">Léana Wu</span>
+          </h1>
+
+          <p class="hero-tagline" data-i18n="heroTagline">
+            把複雜需求轉譯為清晰執行的「語境織者」<br />
+            <span class="highlight-gold">AI 產品企劃 × 提示工程 × 跨文化商業溝通</span>
+          </p>
+
+          <p class="hero-bio" data-i18n="heroBio">
+            結合臺大經濟的量化與法商思維、多國跨文化交流經驗，以及一線營運與團隊統籌實戰；擅長對齊使用者與團隊間的認知落差，將抽象想法落地為具體成果。
+          </p>
+
+          <div class="hero-chips">
+            <span class="chip" data-i18n="chipZodiac">♍ 處女座 Virgo</span>
+            <span class="chip" data-i18n="chipIelts">🌐 IELTS C1 · EMI E1</span>
+            <span class="chip" data-i18n="chipFrench">🇫🇷 法文 DELF A2 · 法國 IÉSEG 交換計畫</span>
+            <span class="chip" data-i18n="chipEdu">🎓 北一女中 → 臺大經濟</span>
+          </div>
+
+          <div class="hero-cta-row">
+            <button id="copy-email-btn" class="btn btn-gold" type="button">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span data-i18n="btnCopyEmail">複製 Email：wu.ejean2@gmail.com</span>
+            </button>
+
+            <button id="download-vcard-btn" class="btn btn-outline" type="button">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span data-i18n="btnVcard">存入手機通訊錄 (.vcf)</span>
+            </button>
+
+            <button id="hero-share-btn" class="btn btn-ghost" type="button">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+                <path d="M14 14h3v3h-3z"></path>
+                <path d="M17 17h4v4h-4z"></path>
+                <path d="M14 20h1"></path>
+                <path d="M20 14h1"></path>
+              </svg>
+              <span data-i18n="btnQr">QR Code 名片</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. INNORA AI 命盤與互動能力雷達圖 -->
+    <section id="ai-profile" class="section">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">INNORA • AI 命盤</p>
+          <h2 class="section-title" data-i18n="aiSectionTitle">AI 角色定位與六維能力雷達</h2>
+        </div>
+        <span class="section-hint" data-i18n="aiHint">點擊雷達圖各維度節點，查看對應的真實實戰證據</span>
+      </div>
+
+      <div class="ai-bento">
+        <!-- 左側：互動式 SVG 六角雷達圖 -->
+        <div class="radar-panel card-surface">
+          <div class="radar-head">
+            <span class="radar-identity">Léana · <span data-i18n="chipZodiacPlain">處女座</span></span>
+            <span class="radar-archetype" data-i18n="archetype">語境織者</span>
+          </div>
+
+          <div class="radar-wrap">
+            <svg id="radar-svg" viewBox="0 0 420 380" role="img" aria-label="六維能力雷達圖：協作溝通 72、商業嗅覺 68、探索動機 65、行動執行 62、學習敏捷 56、技術底子 28">
+              <!-- 由 script.js 動態精確繪製並綁定點擊互動 -->
+            </svg>
+          </div>
+
+          <p class="radar-source">Source: INNORA • AI 命盤 (sifang.404table.com/quiz)</p>
+        </div>
+
+        <!-- 右側：適合方向 + 點擊維度實證 + 吉言 -->
+        <div class="ai-detail-col">
+          <div class="card-surface ai-direction-card">
+            <div class="card-label" data-i18n="fitLabel">適合方向</div>
+            <h3 class="direction-title" data-i18n="fitHeadline">AI 產品企劃 · 提示工程</h3>
+            <p class="direction-desc" data-i18n="fitDesc">
+              對使用者搜尋痛點敏銳，且具備把複雜需求轉化為白話指令的轉譯天賦。
+            </p>
+          </div>
+
+          <!-- 互動式維度實證卡 -->
+          <div class="card-surface evidence-card" id="evidence-card">
+            <div class="evidence-top">
+              <span class="card-label" data-i18n="evidenceLabel">維度實證亮點</span>
+              <span class="evidence-score" id="evidence-score">72 / 100</span>
+            </div>
+            <h3 class="evidence-title" id="evidence-title">協作溝通｜最高優勢維度</h3>
+            <p class="evidence-desc" id="evidence-desc">
+              從 7 位國高中生數學家教的透明親師回饋、系學會公關企業贊助洽談，到高爾夫俱樂部 VIP 宴席接待與熱舞社 20 人團隊統籌，擅長在跨認知情境中「先對齊定義，再推進共識」。
+            </p>
+            <div class="axis-pills" id="axis-pills" aria-label="快速切換能力維度">
+              <!-- 由 script.js 生成按鈕 -->
+            </div>
+          </div>
+
+          <!-- 處女座吉言 -->
+          <div class="card-surface oracle-card">
+            <div class="oracle-badge" data-i18n="oracleLabel">✦ 吉言 · 處女座專屬提醒</div>
+            <p class="oracle-text" data-i18n="oracleText">
+              「處女座的完美主義請別拿來一肩扛下雜事，試著把 AI 當你的數位學弟妹使喚，運勢大吉。」
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 經歷與實戰專案 -->
+    <section id="experience" class="section">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">TRACK RECORD</p>
+          <h2 class="section-title" data-i18n="expSectionTitle">經歷與跨界實戰</h2>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="經歷分類篩選">
+          <button class="filter-btn active" data-filter="all" type="button" data-i18n="filterAll">全部經歷</button>
+          <button class="filter-btn" data-filter="work" type="button" data-i18n="filterWork">教學與營運</button>
+          <button class="filter-btn" data-filter="leadership" type="button" data-i18n="filterLead">領導與國際</button>
+        </div>
+      </div>
+
+      <div class="exp-grid" id="exp-grid">
+        <!-- Card 1: 數學家教 -->
+        <article class="card-surface exp-card" data-category="work">
+          <div class="exp-meta">
+            <span class="exp-period">2022/08 – 迄今</span>
+            <span class="exp-tag" data-i18n="tagTeaching">教學與系統化</span>
+          </div>
+          <h3 class="exp-title" data-i18n="exp1Title">國高中數學家教｜客製化課程與雙軌控管</h3>
+          <p class="exp-desc" data-i18n="exp1Desc">
+            累計輔導 5 位高中生與 2 位國中生。建立個人化教學系統，將抽象數學觀念轉譯為清楚解題步驟；針對考生統籌新進度與大考長程複習，並透過透明親師回饋建立長期信任。
+          </p>
+          <div class="exp-highlights">
+            <span data-i18n="exp1H1">7 位學生實戰</span>
+            <span data-i18n="exp1H2">知識轉譯力</span>
+            <span data-i18n="exp1H3">長程時程規劃</span>
+          </div>
+        </article>
+
+        <!-- Card 2: 熱舞社教學 & 總務 (附照片) -->
+        <article class="card-surface exp-card exp-card-photo" data-category="leadership">
+          <div class="exp-thumb-wrap">
+            <img src="./assets/stage.jpg" alt="大型舞台演出排練統籌現場" class="exp-thumb" loading="lazy" />
+          </div>
+          <div class="exp-body">
+            <div class="exp-meta">
+              <span class="exp-period" data-i18n="exp2Period">高中 – 大學</span>
+              <span class="exp-tag" data-i18n="tagLead">專案統籌 · 內控</span>
+            </div>
+            <h3 class="exp-title" data-i18n="exp2Title">熱舞社教學幹部 & 總務｜四場大型展演統籌</h3>
+            <p class="exp-desc" data-i18n="exp2Desc">
+              大學一年內主導 4 場大型公開演出，帶領 15–20 人團隊完成選曲剪輯、視覺定位、預算控管與排練里程碑；前置調研成員偏好並設計階梯式教學。高中任總務時建立「即時記帳、定期盤點、收支憑證化」內控 SOP。
+            </p>
+            <div class="exp-highlights">
+              <span data-i18n="exp2H1">15–20 人團隊領導</span>
+              <span data-i18n="exp2H2">使用者需求調研</span>
+              <span data-i18n="exp2H3">財務 SOP 建置</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3: 高端餐飲 & 雙語營運 -->
+        <article class="card-surface exp-card" data-category="work">
+          <div class="exp-meta">
+            <span class="exp-period">2025/07–09 · 2026/02–06</span>
+            <span class="exp-tag" data-i18n="tagOps">營運實務</span>
+          </div>
+          <h3 class="exp-title" data-i18n="exp3Title">外場營運與 VIP 接待｜將捷文創 & 向禾餐飲</h3>
+          <p class="exp-desc" data-i18n="exp3Desc">
+            於高爾夫球場俱樂部服務企業高階管理層與 VIP 宴席，精準控管大桌合菜出餐節奏與場域邊界；於公館熱門餐廳以流利英文向外籍客群進行菜單導覽，維持零送錯率與 30 分鐘高效率閉局，並實踐「先對齊名詞定義」化解營運溝通摩擦。
+          </p>
+          <div class="exp-highlights">
+            <span data-i18n="exp3H1">中英雙語接待</span>
+            <span data-i18n="exp3H2">VIP 商務邊界感</span>
+            <span data-i18n="exp3H3">高壓零失誤執行</span>
+          </div>
+        </article>
+
+        <!-- Card 4: 國際與跨文化歷練 (附照片) -->
+        <article class="card-surface exp-card exp-card-photo" data-category="leadership">
+          <div class="exp-thumb-wrap">
+            <img src="./assets/piano.jpg" alt="日本濱松國際鋼琴大賽舞台" class="exp-thumb" loading="lazy" />
+          </div>
+          <div class="exp-body">
+            <div class="exp-meta">
+              <span class="exp-period" data-i18n="exp4Period">跨文化實戰</span>
+              <span class="exp-tag" data-i18n="tagGlobal">國際交流</span>
+            </div>
+            <h3 class="exp-title" data-i18n="exp4Title">國際交流｜模擬聯合國 · 濱松鋼琴賽 · 海外進修</h3>
+            <p class="exp-desc" data-i18n="exp4Desc">
+              兩度代表臺灣赴日參加濱松 PIARA 國際鋼琴大賽，鍛鍊高壓舞台定力；曾任模擬聯合國羅馬尼亞代表協商歐洲議題；赴菲律賓語言學校進修 6 週；並結合法語學習與歐盟法商興趣，規劃前往法國 IÉSEG 管理學院（IÉSEG School of Management）交換。
+            </p>
+            <div class="exp-highlights">
+              <span data-i18n="exp4H1">兩度赴日國際賽</span>
+              <span data-i18n="exp4H2">模擬聯合國代表</span>
+              <span data-i18n="exp4H3">歐盟法商視野</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5: 飛哥補習班陌生開發 -->
+        <article class="card-surface exp-card" data-category="work">
+          <div class="exp-meta">
+            <span class="exp-period">2023/07 – 2023/09</span>
+            <span class="exp-tag" data-i18n="tagBiz">商務推廣</span>
+          </div>
+          <h3 class="exp-title" data-i18n="exp5Title">飛哥文理補習班｜國中部導師與陌生開發</h3>
+          <p class="exp-desc" data-i18n="exp5Desc">
+            跨出舒適圈執行校外實體地推與電話行銷，磨練「黃金 3 秒」提煉核心價值的說服力，並在面對電話冷淡或拒絕時迅速抽離情緒、專注解決家長與學生的真實痛點。
+          </p>
+          <div class="exp-highlights">
+            <span data-i18n="exp5H1">黃金 3 秒提煉</span>
+            <span data-i18n="exp5H2">高挫折容忍度</span>
+            <span data-i18n="exp5H3">痛點溝通</span>
+          </div>
+        </article>
+
+        <!-- Card 6: 臺大經濟系學會公關 -->
+        <article class="card-surface exp-card" data-category="leadership">
+          <div class="exp-meta">
+            <span class="exp-period" data-i18n="exp6Period">大學社團</span>
+            <span class="exp-tag" data-i18n="tagPR">商務公關</span>
+          </div>
+          <h3 class="exp-title" data-i18n="exp6Title">臺大經濟系學會公關部｜企業贊助與資源整合</h3>
+          <p class="exp-desc" data-i18n="exp6Desc">
+            主導撰寫企業贊助企劃書，主動開發並洽談外部品牌合作，成功為年度大型活動「經濟之夜」爭取實質物資贊助，培養對外部商業價值的交換與談判敏銳度。
+          </p>
+          <div class="exp-highlights">
+            <span data-i18n="exp6H1">贊助企劃提案</span>
+            <span data-i18n="exp6H2">外部商務洽談</span>
+            <span data-i18n="exp6H3">跨組織協作</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. 專業能力與學術基礎 -->
+    <section id="skills" class="section">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">CAPABILITIES & BACKGROUND</p>
+          <h2 class="section-title" data-i18n="skillsSectionTitle">專業能力、語言與核心領域</h2>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <!-- 語言能力 -->
+        <div class="card-surface skill-box">
+          <div class="skill-icon">🌐</div>
+          <h3 class="skill-cat" data-i18n="skillCatLang">多語與跨文化溝通</h3>
+          <ul class="skill-list">
+            <li>
+              <strong data-i18n="langZh">中文（繁體）</strong>
+              <span class="skill-lvl" data-i18n="lvlNative">母語精通</span>
+            </li>
+            <li>
+              <strong data-i18n="langEn">英語 English</strong>
+              <span class="skill-lvl" data-i18n="lvlEn">IELTS C1 · EMI 認證 E1（已修 8 門 21 學分）</span>
+            </li>
+            <li>
+              <strong data-i18n="langFr">法語 Français</strong>
+              <span class="skill-lvl" data-i18n="lvlFr">DELF A2 · 社會科學法語文獻閱讀</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- 經濟法商與實務分析 -->
+        <div class="card-surface skill-box">
+          <div class="skill-icon">📊</div>
+          <h3 class="skill-cat" data-i18n="skillCatCert">經濟法商與實務管理</h3>
+          <ul class="skill-list">
+            <li>
+              <strong data-i18n="cert1">計量經濟學導論 & 財務管理</strong>
+              <span class="skill-lvl" data-i18n="cert1Desc">臺大經濟全英語授課皆獲 A</span>
+            </li>
+            <li>
+              <strong data-i18n="cert2">商事法總論及公司法 & 投資學</strong>
+              <span class="skill-lvl" data-i18n="cert2Desc">市場監管、跨國法規與企業決策分析</span>
+            </li>
+            <li>
+              <strong data-i18n="cert3">法文社會科學文獻 & 法國當代社會</strong>
+              <span class="skill-lvl" data-i18n="cert3Desc">臺大專題獲 A- · 法國 IÉSEG 交換行前準備</span>
+            </li>
+            <li>
+              <strong data-i18n="cert4">財務內控與預算規劃</strong>
+              <span class="skill-lvl" data-i18n="cert4Desc">社團總務即時記帳、定期盤點與憑證 SOP</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- AI 與數位工具 -->
+        <div class="card-surface skill-box">
+          <div class="skill-icon">✦</div>
+          <h3 class="skill-cat" data-i18n="skillCatAi">AI 企劃與數據工具</h3>
+          <ul class="skill-list">
+            <li>
+              <strong data-i18n="tool1">AI 提示工程與需求轉譯</strong>
+              <span class="skill-lvl" data-i18n="tool1Desc">痛點拆解 · 白話指令化 · 工作流賦能</span>
+            </li>
+            <li>
+              <strong data-i18n="tool2">量化與法商分析</strong>
+              <span class="skill-lvl" data-i18n="tool2Desc">計量經濟學導論 A · 財務管理 A · 商事法</span>
+            </li>
+            <li>
+              <strong data-i18n="tool3">Excel / PowerPoint / Canva</strong>
+              <span class="skill-lvl" data-i18n="tool3Desc">熟手 · 市場資料分析與提案簡報</span>
+            </li>
+            <li>
+              <strong data-i18n="tool4">Python 資料處理</strong>
+              <span class="skill-lvl" data-i18n="tool4Desc">基礎 · 機器學習與市場資料分析</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 價值觀與工作哲學 -->
+    <section id="philosophy" class="section">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">MINDSET & VALUES</p>
+          <h2 class="section-title" data-i18n="philSectionTitle">語境織者的處事底色</h2>
+        </div>
+      </div>
+
+      <div class="phil-grid">
+        <div class="card-surface phil-card">
+          <span class="phil-num">01</span>
+          <h3 class="phil-title" data-i18n="phil1Title">訊噪分離與情緒韌性</h3>
+          <p class="phil-desc" data-i18n="phil1Desc">
+            面對高壓或嚴厲反饋時，習慣迅速過濾情緒雜訊，只提取背後客觀且具建設性的事實，冷靜聚焦於「如何把事情做好」。
+          </p>
+        </div>
+
+        <div class="card-surface phil-card">
+          <span class="phil-num">02</span>
+          <h3 class="phil-title" data-i18n="phil2Title">破除冰山，先對齊語境</h3>
+          <p class="phil-desc" data-i18n="phil2Desc">
+            不單向預設他人理解自己的脈絡；無論團隊溝通或產品規劃，習慣先「對齊名詞定義與底層痛點」，讓共識真正落地。
+          </p>
+        </div>
+
+        <div class="card-surface phil-card">
+          <span class="phil-num">03</span>
+          <h3 class="phil-title" data-i18n="phil3Title">反脆弱的成長型思維</h3>
+          <p class="phil-desc" data-i18n="phil3Desc">
+            凡是感到緊張或想迴避的挑戰，往往是最具爆發力的成長點。從陌生電訪、大型展演到海外獨旅，在每次破繭中持續迭代。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. 頁尾聯絡區 -->
+    <footer class="site-footer card-surface">
+      <div class="footer-content">
+        <div>
+          <h2 class="footer-title" data-i18n="footerTitle">期待與你交流 AI 產品企劃、跨文化專案與合作機會</h2>
+          <p class="footer-sub">
+            Email：<a href="mailto:wu.ejean2@gmail.com" class="footer-link">wu.ejean2@gmail.com</a>
+          </p>
+        </div>
+        <div class="footer-actions">
+          <button id="footer-copy-email" class="btn btn-gold" type="button" data-i18n="btnCopySimple">複製 Email</button>
+          <button id="footer-share-btn" class="btn btn-outline" type="button" data-i18n="btnShare">分享名片</button>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 吳奕靚 Léana Wu · Personal Digital Card</span>
+        <span data-i18n="privacyNote">為保護個人隱私，本公開分享名片已主動隱藏身分證字號、住址等敏感資訊。</span>
+      </div>
+    </footer>
+  </main>
+
+  <!-- 分享名片 / QR Code 互動視窗 -->
+  <div id="share-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="share-modal-title">
+    <div class="modal-card card-surface">
+      <div class="modal-header">
+        <h3 id="share-modal-title" data-i18n="modalTitle">分享我的個人名片</h3>
+        <button id="close-share-btn" class="modal-close" type="button" aria-label="關閉視窗">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="qr-box">
+          <div id="qr-container" class="qr-container" aria-label="名片網址 QR Code"></div>
+          <p class="qr-caption" id="qr-caption" data-i18n="qrCaption">
+            手機掃描即可開啟名片（部署上網後自動對應網址）
+          </p>
+        </div>
+
+        <div class="share-url-group">
+          <label for="share-url-input" class="share-label" data-i18n="shareUrlLabel">名片網址（若已上傳 GitHub Pages / Netlify，可貼上網址即時產生 QR Code）</label>
+          <div class="share-input-row">
+            <input id="share-url-input" type="url" class="share-input" placeholder="https://your-name.github.io/personal-card/" />
+            <button id="copy-url-btn" class="btn btn-gold btn-sm" type="button" data-i18n="btnCopyUrl">複製網址</button>
+          </div>
+        </div>
+
+        <div class="share-intro-group">
+          <div class="share-label-row">
+            <span class="share-label" data-i18n="shareIntroLabel">一鍵複製自我介紹短文案（適合貼給 LINE / LinkedIn / Email）</span>
+          </div>
+          <textarea id="share-intro-text" class="share-textarea" rows="4" readonly></textarea>
+          <div class="modal-footer-btns">
+            <button id="copy-intro-btn" class="btn btn-outline btn-sm" type="button" data-i18n="btnCopyIntro">複製介紹文案</button>
+            <button id="native-share-btn" class="btn btn-ghost btn-sm" type="button" data-i18n="btnSystemShare">系統分享</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 輕量提示 Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
